@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    body {
+        background-color: #f5f5dc; 
+        color: #5c4033;            
+    }
+
+    h1, label, legend, input, select, option {
+        color: #5c4033;
+    }
+</style>
+
+    <h1>Form Demo</h1>
+    <div style="background-color: rgb(236, 156, 194); padding: 10px;">
+        <p>Welcome to the form demo!</p>
+    </div>
+
+    <form action="savedata.php" method="post" name="f1">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        Your phone number:<input type="tel" name="phone"><br><br>
+
+        Sex:
+        <input type="radio" name="sex" value="M"> Male
+        <input type="radio" name="sex" value="F"> Female<br><br>
+
+        <select name="lst_age">
+            <option value="">-- Select Age --</option>
+            <option value="1">1-10</option>
+            <option value="2">11-20</option>
+            <option value="3">21-30</option>
+            <option value="4">31-40</option>
+            <option value="5">&gt;40</option>
+        </select><br><br>
+
+        <fieldset>
+            <legend>Your Interesting Toys</legend>
+            <input type="checkbox" name="chk_toys[]" value="1">Sylvanian Families<br>
+            <input type="checkbox" name="chk_toys[]" value="2">Jellycat<br>
+            <input type="checkbox" name="chk_toys[]" value="3">Monchhichi<br>   
+        </fieldset>
+
+        <div class="right-images">
+            <img src="౨ৎ.jpg" alt="Sylvanian" style="width: 220px; height: 160px; object-fit: cover; display: inline-block; margin: 5px;">
+            <img src="a2243914541d100effc8742c26a3ee48.jpg" alt="Jellycat" style="width: 220px; height: 160px; object-fit: cover; display: inline-block; margin: 5px;">
+            <img src="2e816b4f5e257ff2fa792eb5b9b40cc1.jpg" alt="Monchhichi" style="width: 220px; height: 160px; object-fit: cover; display: inline-block; margin: 5px;">
+        </div>
+
+<form action="savedata.php" method="post" name="f1">
+    
+</form>
+        Select your favorite color:<input type="color" name="favcolor"><br>
+        Point:<input type="range" name="point" ><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
